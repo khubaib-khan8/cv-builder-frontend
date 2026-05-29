@@ -1,0 +1,117 @@
+/* pages/Dashboard.css */
+.dash-page {
+  padding: 32px 32px 60px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.dash-header {
+  display: flex; align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.dash-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.8rem; font-weight: 800;
+  color: #0f172a; margin: 0 0 4px;
+}
+
+.dash-sub { font-size: .9rem; color: #64748b; margin: 0; }
+
+.dash-new-btn {
+  background: #1a7a5e; color: #fff;
+  border: none; border-radius: 9px;
+  padding: 11px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .9rem; font-weight: 700;
+  cursor: pointer; transition: background .2s;
+  box-shadow: 0 4px 14px rgba(26,122,94,.25);
+}
+.dash-new-btn:hover { background: #155f49; }
+
+.dash-error {
+  background: #fef2f2; border: 1px solid #fecaca;
+  color: #dc2626; border-radius: 8px;
+  padding: 12px 18px; font-size: .88rem;
+  margin-bottom: 20px;
+}
+
+.dash-loading {
+  display: flex; flex-direction: column;
+  align-items: center; gap: 14px;
+  padding: 80px 0; color: #64748b;
+}
+
+.dash-spinner {
+  width: 40px; height: 40px;
+  border: 3px solid #e2e8f0;
+  border-top-color: #1a7a5e;
+  border-radius: 50%;
+  animation: dash-spin .75s linear infinite;
+}
+
+@keyframes dash-spin { to { transform: rotate(360deg); } }
+
+.dash-empty {
+  text-align: center; padding: 80px 24px; color: #64748b;
+}
+.dash-empty-icon { font-size: 3.5rem; display: block; margin-bottom: 16px; }
+.dash-empty h3 { font-size: 1.3rem; color: #0f172a; margin: 0 0 8px; }
+.dash-empty p  { font-size: .9rem; margin: 0 0 24px; }
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.dash-card {
+  background: #fff; border-radius: 14px;
+  box-shadow: 0 2px 12px rgba(0,0,0,.07);
+  overflow: hidden; transition: box-shadow .2s, transform .2s;
+  display: flex; flex-direction: column;
+}
+.dash-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,.12); transform: translateY(-2px); }
+
+.dash-card-badge {
+  color: #fff; font-size: .75rem; font-weight: 700;
+  text-transform: capitalize; letter-spacing: .5px;
+  padding: 6px 16px;
+}
+
+.dash-card-body { padding: 18px 20px; flex: 1; }
+
+.dash-card-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.1rem; font-weight: 700;
+  color: #0f172a; margin: 0 0 4px;
+}
+
+.dash-card-title { font-size: .83rem; color: #64748b; margin: 0 0 8px; }
+.dash-card-date  { font-size: .78rem; color: #94a3b8; margin: 0 0 12px; }
+
+.dash-card-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+.dash-card-stats span {
+  font-size: .78rem; color: #475569;
+  background: #f8fafc; border: 1px solid #e2e8f0;
+  border-radius: 6px; padding: 3px 10px;
+}
+
+.dash-card-actions { display: flex; border-top: 1px solid #f1f5f9; }
+
+.dash-edit-btn, .dash-delete-btn {
+  flex: 1; padding: 12px; border: none; background: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .875rem; font-weight: 600; cursor: pointer; transition: background .2s;
+}
+.dash-edit-btn   { color: #1a7a5e; border-right: 1px solid #f1f5f9; }
+.dash-edit-btn:hover   { background: #f0fdf4; }
+.dash-delete-btn { color: #ef4444; }
+.dash-delete-btn:hover { background: #fef2f2; }
+.dash-delete-btn:disabled { opacity: .5; cursor: not-allowed; }
+
+@media (max-width: 600px) {
+  .dash-header { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .dash-grid   { grid-template-columns: 1fr; }
+  .dash-page   { padding: 20px 16px; }
+}

@@ -1,0 +1,218 @@
+/* components/Layout.css */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+.layout-root {
+  display: flex;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  background: #f1f5f9;
+}
+
+/* ── Sidebar — LIGHT THEME ───────────────────────────── */
+.layout-sidebar {
+  width: 210px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  top: 0; left: 0;
+  height: 100vh;
+  z-index: 50;
+  box-shadow: 2px 0 8px rgba(0,0,0,.04);
+}
+
+/* Brand */
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 20px 18px;
+  cursor: pointer;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 8px;
+  flex-shrink: 0;
+}
+
+.sidebar-brand-mark {
+  width: 30px; height: 30px;
+  background: #1a7a5e;
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Fraunces', serif;
+  font-weight: 800; font-size: .95rem; color: #fff;
+  flex-shrink: 0;
+}
+
+.sidebar-brand-text {
+  font-family: 'Fraunces', serif;
+  font-size: 1rem; font-weight: 700;
+  color: #0f172a;
+}
+
+.sidebar-brand-ai {
+  color: #1a7a5e;
+  font-size: .58rem;
+  font-style: normal;
+}
+
+/* Nav */
+.sidebar-nav {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 0 10px;
+  overflow-y: auto;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  background: none;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: left;
+  transition: background .15s;
+  width: 100%;
+}
+
+.sidebar-link-icon {
+  font-size: .95rem;
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.sidebar-link-label {
+  font-family: 'DM Sans', sans-serif;
+  font-size: .865rem;
+  font-weight: 500;
+  color: #64748b;
+  transition: color .15s;
+}
+
+.sidebar-link:hover {
+  background: #f8fafc;
+}
+.sidebar-link:hover .sidebar-link-label {
+  color: #1a7a5e;
+}
+
+.sidebar-link.active {
+  background: #e8f5f1;
+}
+.sidebar-link.active .sidebar-link-label {
+  color: #1a7a5e;
+  font-weight: 700;
+}
+.sidebar-link.active .sidebar-link-icon {
+  filter: none;
+}
+
+/* Bottom */
+.sidebar-bottom {
+  padding: 14px 10px;
+  border-top: 1px solid #f1f5f9;
+  flex-shrink: 0;
+}
+
+/* Logged in user */
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 0 4px;
+}
+
+.sidebar-user-avatar {
+  width: 30px; height: 30px;
+  background: #1a7a5e;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: .85rem; font-weight: 700; color: #fff;
+  flex-shrink: 0;
+}
+
+.sidebar-user-name {
+  font-size: .82rem; font-weight: 600;
+  color: #0f172a;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+.sidebar-logout {
+  width: 100%;
+  padding: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  color: #dc2626;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .82rem; font-weight: 600;
+  cursor: pointer;
+  transition: all .2s;
+}
+.sidebar-logout:hover {
+  background: #fee2e2;
+}
+
+/* Not logged in */
+.sidebar-auth-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-login-btn {
+  width: 100%; padding: 8px;
+  background: none;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 7px;
+  color: #475569;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .82rem; font-weight: 600;
+  cursor: pointer; transition: all .2s;
+}
+.sidebar-login-btn:hover {
+  border-color: #1a7a5e; color: #1a7a5e;
+}
+
+.sidebar-signup-btn {
+  width: 100%; padding: 8px;
+  background: #1a7a5e;
+  border: none;
+  border-radius: 7px;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .82rem; font-weight: 600;
+  cursor: pointer; transition: all .2s;
+}
+.sidebar-signup-btn:hover { background: #155f49; }
+
+/* ── Main content ────────────────────────────────────── */
+.layout-main {
+  flex: 1;
+  margin-left: 210px;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 768px) {
+  .layout-sidebar { width: 64px; }
+  .sidebar-brand-text,
+  .sidebar-brand-ai,
+  .sidebar-link-label,
+  .sidebar-user-name,
+  .sidebar-logout,
+  .sidebar-auth-btns { display: none; }
+  .layout-main { margin-left: 64px; }
+  .sidebar-brand { justify-content: center; padding: 18px 8px; }
+  .sidebar-link  { justify-content: center; padding: 12px 8px; }
+  .sidebar-user  { justify-content: center; }
+}

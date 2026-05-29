@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600&display=swap');
+
+.modern-cv {
+  background: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.78rem;
+  color: #1a1a1a;
+  padding: 1.6rem 1.8rem;
+  min-height: 100%;
+}
+
+/* HEADER */
+.modern-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 0.3rem;
+}
+
+.modern-name {
+  font-family: 'DM Serif Display', serif;
+  font-size: 1.7rem;
+  font-weight: 400;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.modern-role {
+  font-size: 0.72rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 3px;
+  font-weight: 500;
+}
+
+.modern-header-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  font-size: 0.7rem;
+  color: #666;
+}
+
+.modern-top-line {
+  height: 2px;
+  background: #0f172a;
+  margin: 0.6rem 0 0.3rem;
+}
+
+/* Contact row */
+.modern-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.4rem 0;
+}
+
+.modern-contact-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #999;
+  flex-shrink: 0;
+  min-width: 70px;
+}
+
+.modern-contact-items {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.modern-contact-items span {
+  font-size: 0.72rem;
+  color: #555;
+}
+
+.modern-divider {
+  height: 1px;
+  background: #e2e8f0;
+  margin: 0.4rem 0;
+}
+
+/* SECTIONS */
+.modern-section {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 0.8rem;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.modern-section:last-child { border-bottom: none; }
+
+.modern-section-label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #94a3b8;
+  padding-top: 2px;
+  line-height: 1.3;
+}
+
+.modern-section-content {}
+
+.modern-body-text {
+  font-size: 0.77rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Entry */
+.modern-entry {
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #f8fafc;
+}
+.modern-entry:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.modern-entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-bottom: 4px;
+}
+
+.modern-entry-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.modern-entry-company {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.modern-entry-date {
+  font-size: 0.68rem;
+  color: #aaa;
+  white-space: nowrap;
+}
+
+.modern-bullets {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.modern-bullets li {
+  font-size: 0.74rem;
+  color: #555;
+  line-height: 1.5;
+  padding-left: 12px;
+  position: relative;
+}
+
+.modern-bullets li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #0f172a;
+  font-size: 0.6rem;
+  top: 2px;
+}
+
+/* Skills */
+.modern-skills-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.modern-skill-item {
+  font-size: 0.7rem;
+  color: #444;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+/* Certs */
+.modern-certs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+}
+
+.modern-cert-item {
+  font-size: 0.72rem;
+  color: #555;
+  line-height: 1.4;
+}

@@ -1,0 +1,144 @@
+/* pages/Auth.css */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800&family=DM+Sans:wght@400;500;600&display=swap');
+
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027 0%, #1a7a5e 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+/* ── Card ─────────────────────────────────────────────── */
+.auth-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 44px 48px;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+}
+
+/* ── Brand ───────────────────────────────────────────── */
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 28px;
+  width: fit-content;
+}
+
+.auth-brand-mark {
+  width: 30px; height: 30px;
+  background: #1a7a5e;
+  border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Fraunces', serif;
+  font-weight: 800; font-size: .9rem; color: #fff;
+}
+
+.auth-brand-text {
+  font-family: 'Fraunces', serif;
+  font-size: 1.05rem; font-weight: 700;
+  color: #0f172a;
+}
+
+/* ── Headings ────────────────────────────────────────── */
+.auth-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.75rem; font-weight: 800;
+  color: #0f172a; margin: 0 0 6px;
+}
+
+.auth-sub {
+  font-size: .9rem; color: #64748b;
+  margin: 0 0 24px;
+}
+
+/* ── Error banner ────────────────────────────────────── */
+.auth-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-size: .875rem;
+  margin-bottom: 20px;
+}
+
+/* ── Form ────────────────────────────────────────────── */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.auth-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-group label {
+  font-size: .82rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.auth-group input {
+  padding: 11px 14px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .9rem;
+  color: #0f172a;
+  outline: none;
+  transition: border-color .2s;
+}
+
+.auth-group input:focus {
+  border-color: #1a7a5e;
+}
+
+/* ── Submit button ───────────────────────────────────── */
+.auth-btn {
+  margin-top: 4px;
+  padding: 13px;
+  background: #1a7a5e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: .95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s, opacity .2s;
+  box-shadow: 0 4px 14px rgba(26,122,94,.3);
+}
+
+.auth-btn:hover:not(:disabled) { background: #155f49; }
+.auth-btn:disabled { opacity: .65; cursor: not-allowed; }
+
+/* ── Switch link ─────────────────────────────────────── */
+.auth-switch {
+  text-align: center;
+  margin-top: 22px;
+  font-size: .875rem;
+  color: #64748b;
+}
+
+.auth-switch a {
+  color: #1a7a5e;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-switch a:hover { text-decoration: underline; }
+
+/* ── Responsive ──────────────────────────────────────── */
+@media (max-width: 480px) {
+  .auth-card { padding: 32px 24px; }
+}
